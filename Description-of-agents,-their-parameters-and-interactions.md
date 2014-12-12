@@ -8,11 +8,12 @@ Computing local gradient for Chemotaxis:
 - compute y and x displacement: cos(max1/(max1+max2)*pi/2)*displacement=y
 
 # Osteoclasts
-Large multicellular cells, resorbing bone
+- Large multicellular cells, resorbing bone
+- Diameter: 20-30µm
 
 # Osteoblasts
-Secrete bone after Osteoclasts created resorption pit
-
+- Secrete bone after Osteoclasts created resorption pit
+- Diameter: 150-200µm
 # Pointsources
 Currently simply there to model an unknown gradient<br>
 L=Lmax*(A-p)^n+L0 with 
