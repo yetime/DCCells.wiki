@@ -1,7 +1,9 @@
 # Dormant cancer cells
+
 ## Memory
 - GFP: Marker for cancer cells in experiments
 - DiD label: Stains membrane, gets diluted when cells divide - together with GFP a marker for dormant cells (not dividing)
+
 ## Functions
 Computing local gradient for Chemotaxis:
 - find the two highest concentrations (currently just at the centre of the four sides of the square)
@@ -14,6 +16,7 @@ Computing local gradient for Chemotaxis:
 # Osteoblasts
 - Secrete bone after Osteoclasts created resorption pit
 - Diameter: 150-200µm
+
 # Pointsources
 Currently simply there to model an unknown gradient<br>
 L=Lmax*(A-p)^n+L0 with 
