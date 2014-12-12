@@ -1,3 +1,0 @@
-Welcome to the DCCells wiki!
-
-Just collecting facts and figs about the model, agents, biology, ...
