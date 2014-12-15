@@ -9,4 +9,5 @@ BMU birthrate: different definition for trabecular and cortical bone (histology)
 
 # Bone properties
 
-*size: osteons and single trabecula (10–500 μm) -> microstructure
+* size: osteons and single trabecula (10–500 μm) -> microstructure
+* size entire bones: in the cm range
