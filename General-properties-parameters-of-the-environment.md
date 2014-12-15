@@ -1,0 +1,3 @@
+# BMU Properties
+
+BMU birthrate
