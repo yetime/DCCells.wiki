@@ -1,3 +1,6 @@
 # BMU Properties
 
-BMU birthrate
+BMU birthrate: different definition for trabecular and cortical bone (histology)
+* cortical: 2D activation freq eq. 3D origination freq
+* trabecular: (Hernandez et al 1999)
+** adult cancellous bone ( I guess human), lifespan of a BMU around 3 months, rate of progression about 10µm/day and BMU width about 500-800µm, so the total progression of one BMU (in its lifespan) would be 1000µm, but measurements showed about 2000-3000µm
