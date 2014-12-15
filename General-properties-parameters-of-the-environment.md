@@ -6,3 +6,7 @@ BMU birthrate: different definition for trabecular and cortical bone (histology)
 * Origination, Progression, Termination (Parfit 2002)
 * Origination freq. might be influenced by location and age of lining cells
 * Direction of progression might be in line with stress trajectories and bone grain
+
+# Bone properties
+
+*size: osteons and single trabecula (10–500 μm) -> microstructure
