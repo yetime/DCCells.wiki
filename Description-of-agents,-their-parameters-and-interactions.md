@@ -12,10 +12,12 @@ Computing local gradient for Chemotaxis:
 # Osteoclasts
 - Large multicellular cells, resorbing bone
 - Diameter: 20-30µm
+- 10 to 20 at tip of BMU
 
 # Osteoblasts
 - Secrete bone after Osteoclasts created resorption pit
 - Diameter: 150-200µm
+- 1000 - 2000 follow Osteoclasts in BMU and fill the resorption pits
 
 # Pointsources
 Currently simply there to model an unknown gradient<br>
