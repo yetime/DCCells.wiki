@@ -6,6 +6,8 @@ BMU birthrate: different definition for trabecular and cortical bone (histology)
 * Origination, Progression, Termination (Parfit 2002)
 * Origination freq. might be influenced by location and age of lining cells
 * Direction of progression might be in line with stress trajectories and bone grain
+* Lifespan 100-300 days (Rhyser 2009)
+* Length 2 - 7 mm
 
 # Bone properties
 
