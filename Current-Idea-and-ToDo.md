@@ -6,5 +6,6 @@
 * Area round capilary is reversal zone
 * params to adjust: d_OC, d_OB (death), c_OC, c_OB (birth) although actually the lifetimes of the cells should result in the right behavior? 
 * v_OC, v_C (speed) 
+* what about n_OC (number of nuclei? OC born at capillary migrate to front and fuse instead of creating gigantic OC that moves to tip? Dying of OC happens when all their nuclei are dead, up to then they just change size?)
 
 2) Creating environment with stochastic frequencies of BMU activiation, depending on surface properties (quiescent, active)
