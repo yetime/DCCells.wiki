@@ -1,4 +1,4 @@
-1) Setup a single BMU that is moving...
+1) Setup a single BMU that is moving... (entirely phenomenological)
 * Capillary tip is moving ... producing OC and OB (rates: c_OC and c_OB)
 * OC are moving to the tip
 * OB do not move (rate of moving area is determined by creation and destruction (differentiation and apoptosis of OB)
