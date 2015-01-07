@@ -14,6 +14,10 @@ Computing local gradient for Chemotaxis:
 - Diameter: 20-30µm
 - 10 to 20 at tip of BMU
 
+# Baseunits of model
+- time: minutes
+- space: micrometer
+
 # Osteoblasts
 - Secrete bone after Osteoclasts created resorption pit
 - Diameter: 150-200µm
