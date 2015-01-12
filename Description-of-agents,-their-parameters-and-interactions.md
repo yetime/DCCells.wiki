@@ -13,6 +13,7 @@ Computing local gradient for Chemotaxis:
 - Large multicellular cells, resorbing bone
 - Diameter: 150-200µm
 - 10 to 20 at tip of BMU
+- speed about 10 um/day (0.00694um/min)
 
 # Baseunits of model
 - time: minutes
