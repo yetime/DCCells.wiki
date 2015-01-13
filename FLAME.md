@@ -3,7 +3,7 @@ Added additional c library file with helper functions, changed the xparser Makef
 Bug: If no agents are present who read from a message board (cause they weren't generated at that point in time) some fuck-up happens to the lock and unlock of the messageboards...
 
 Fix: xparser main.tmpl lines 398-406
-<verbatim>
+```
 /* For each message check if their exists agents that input/output the message */
     <?foreach message?>FLAME_$name_message_board_write = 0;
     FLAME_$name_message_board_read = 0;
@@ -13,7 +13,7 @@ Fix: xparser main.tmpl lines 398-406
     /* Reading agents */
     <?foreach readingxagent?>if($name_$start_state_state->agents != NULL) FLAME_$message_name_message_board_read = 1;
     <?end foreach?>
-</verbatim>
+```
 
 Changed to:
 
