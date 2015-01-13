@@ -16,7 +16,7 @@ Fix: xparser main.tmpl lines 398-406
 
 Changed to:
 
-`   <?foreach sendingxagent?> FLAME_$message_name_message_board_write = 1;
+`    <?foreach sendingxagent?> FLAME_$message_name_message_board_write = 1;
     <?end foreach?> 
     <?foreach readingxagent?> FLAME_$message_name_message_board_read = 1;
     <?end foreach?>`
