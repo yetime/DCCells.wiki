@@ -4,7 +4,7 @@ Bug: If no agents are present who read from a message board (cause they weren't 
 
 Fix: xparser main.tmpl lines 398-406
 
-'/* For each message check if their exists agents that input/output the message */
+`/* For each message check if their exists agents that input/output the message */
 <?foreach message?>FLAME_$name_message_board_write = 0;
 FLAME_$name_message_board_read = 0;
 /* Sending agents */
@@ -12,11 +12,11 @@ FLAME_$name_message_board_read = 0;
 <?end foreach?>
 /* Reading agents */
 <?foreach readingxagent?>if($name_$start_state_state->agents != NULL) FLAME_$message_name_message_board_read = 1;
-<?end foreach?>'
+<?end foreach?>`
 
 Changed to:
 
-'<?foreach sendingxagent?> FLAME_$message_name_message_board_write = 1;
+`<?foreach sendingxagent?> FLAME_$message_name_message_board_write = 1;
 <?end foreach?> 
 <?foreach readingxagent?> FLAME_$message_name_message_board_read = 1;
-<?end foreach?>'
+<?end foreach?>`
