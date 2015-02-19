@@ -9,6 +9,11 @@ BMU birthrate: different definition for trabecular and cortical bone (histology)
 * Lifespan 100-300 days (Rhyser 2009)
 * Length 2 - 7 mm (350µm ahead of the capillary tip and about 4500µm behind (tail)
 
+BMU initiation
+* first OC
+* up to about 10, maximal erosion between 9-14 days, then filling up starts (Komarova 2003)
+* introduction of z (relative bonemass) analogous to Komarova to couple resorption and synthesis of bone
+
 # Bone properties
 
 * size: osteons and single trabecula (10–500 μm) -> microstructure
