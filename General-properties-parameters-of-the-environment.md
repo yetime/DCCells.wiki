@@ -15,7 +15,7 @@ BMU initiation
 * introduction of z (relative bonemass) analogous to Komarova to couple resorption and synthesis of bone, 
 * estimated rates (in Komarova) et al: 
   * Resorption 0.24% per day per cell
-  * Synthesis 0.0017% per day per cell
+  * Synthesis 0.0017% per day per cell (here used divided by max number of OC nuclei to adjust for different sizes of OC
 
 # Bone properties
 
