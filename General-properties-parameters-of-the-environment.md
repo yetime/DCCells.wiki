@@ -13,7 +13,7 @@ BMU initiation
 * first OC
 * up to about 10, maximal erosion between 9-14 days, then filling up starts (Komarova 2003)
 * introduction of z (relative bonemass) analogous to Komarova to couple resorption and synthesis of bone, 
-* estimated rates: 
+* estimated rates (in Komarova) et al: 
   * Resorption 0.24% per day per cell
   * Synthesis 0.0017% per day per cell
 
