@@ -16,7 +16,7 @@ Computing local gradient for Chemotaxis:
 - speed about 10 um/day (0.00694um/min)
 
 # Baseunits of model
-- time: minutes
+- time: hours
 - space: micrometer
 
 # Osteoblasts
