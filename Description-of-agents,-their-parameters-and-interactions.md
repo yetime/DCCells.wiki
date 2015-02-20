@@ -14,6 +14,7 @@ Computing local gradient for Chemotaxis:
 - Diameter: 150-200µm
 - 10 to 20 at tip of BMU
 - speed about 10 um/day (0.00694um/min)
+- lifetime about 16 days (of one nucleus), per BMU OC team: about 80 nuclei present (Parfitt 1996), turnover is about 8% per day (7 new nuclei per day)
 
 # Baseunits of model
 - time: hours
