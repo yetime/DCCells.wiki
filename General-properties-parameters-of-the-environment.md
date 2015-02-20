@@ -17,6 +17,12 @@ BMU initiation
   * Resorption 0.24% per day per cell
   * Synthesis 0.0017% per day per cell (here used divided by max number of OC nuclei to adjust for different sizes of OC
 
+BMU finalization
+* estimated time for completion at each cross-sectional location: 120 days (Parfitt 1996)
+
+Activation frequency
+* Apparently first introduced by Frost as initiation frequency of BMUs
+
 # Bone properties
 
 * size: osteons and single trabecula (10–500 μm) -> microstructure
