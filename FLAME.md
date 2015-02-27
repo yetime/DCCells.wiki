@@ -1,5 +1,7 @@
 Added additional c library file with helper functions, changed the xparser Makefile template, so it is included in each round of compilation...
 
+Added liblgsl libraries to Makefile template for ODE integration
+
 Bug: If no agents are present who read from a message board (cause they weren't generated at that point in time) some fuck-up happens to the lock and unlock of the messageboards...
 
 Fix: xparser main.tmpl lines 398-406
