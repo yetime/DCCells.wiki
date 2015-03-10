@@ -21,7 +21,8 @@ BMU finalization
 * estimated time for completion at each cross-sectional location: 120 days (Parfitt 1996)
 
 Activation frequency
-* Apparently first introduced by Frost as initiation frequency of BMUs
+* Apparently first introduced by Frost as initiation frequency of BMUs, it is based on histological sections and gives how many BMUs are observed in a section, this is not the BMU origination frequency (as in: How many BMUs get initiated over a certain time on a bone surface), Hernandez et al. related the initiation and activation frequency as follows:
+   * OR.f(BMUs/mm^2/day)=Ac.f/(BMU.width*BMU.totalD) with BMU.totalD=BMU.Lifespan*BMU.progression
 
 # Bone properties
 
