@@ -22,7 +22,7 @@ BMU finalization
 
 Activation frequency
 * Apparently first introduced by Frost as initiation frequency of BMUs, it is based on histological sections and gives how many BMUs are observed in a section, this is not the BMU origination frequency (as in: How many BMUs get initiated over a certain time on a bone surface), Hernandez et al. related the initiation and activation frequency as follows:
-   * OR.f(BMUs/mm^2/day)=Ac.f/(BMU.width x BMU.totalD) with BMU.totalD=BMU.Lifespan x BMU.progression
+   * OR.f(BMUs/mm^2/day)=Ac.f/(BMU.width &times; BMU.totalD) with BMU.totalD=BMU.Lifespan &times; BMU.progression
 
 # Bone properties
 
