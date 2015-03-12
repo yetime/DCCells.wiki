@@ -1,0 +1,4 @@
+* Activation frequency: 10/year = 0.00114/h
+* BMU origination frequency
+  * for BMUs of 500um x 1000um: 0.000114/h on 50000um and 0.0000228 on 10000um
+  * for BMUs of 500um x 2000um: 0.0000571 on 50000um and 0.0000114 on 10000um
