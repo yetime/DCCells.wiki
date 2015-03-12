@@ -25,6 +25,7 @@ Activation frequency
    * OR.f(BMUs/mm^2/day)=Ac.f/(BMU.width &times; BMU.totalD) with BMU.totalD=BMU.Lifespan &times; BMU.progression
 
 * About 21% of the bone surface active in mice over 15 days period at any timepoint in mice (Birkhold2015)
+* Activation Frequency Ac.f~10 per year (Gonzalez 2002)
 
 # Bone properties
 
