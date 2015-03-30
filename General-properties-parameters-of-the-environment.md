@@ -31,3 +31,4 @@ Activation frequency
 
 * size: osteons and single trabecula (10–500 μm) -> microstructure
 * size entire bones: in the cm range
+* Frequently given: Bone surface / Bone volume (in mm^-1), 63 - 87 (according to Martin-Badosa 2003)
