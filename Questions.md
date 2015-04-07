@@ -1,0 +1,11 @@
+How das Osteoporosis effect metastisis risk in breast cancer women?
+* Treatment against Osteoporosis decreases risk of relapse...
+
+Is the release of HSC related to bone-turnover and if so, what is the frequency?
+
+How big is the percentage of DCCs that get activated and don't grow into tumors?
+* What's the role of the immune system?
+
+Other possibilities for "vicious cycles":
+* Once activated and growing, DCCs should recruit more blood vessels making their niche less hypoxic (closer to vascular niche that hosts the short term dormant HSC)
+* Actived DCCs increase bone resorption: Tumor activation frequency should increase in the vincinity of DCC
