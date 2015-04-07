@@ -9,3 +9,5 @@ How big is the percentage of DCCs that get activated and don't grow into tumors?
 Other possibilities for "vicious cycles":
 * Once activated and growing, DCCs should recruit more blood vessels making their niche less hypoxic (closer to vascular niche that hosts the short term dormant HSC)
 * Actived DCCs increase bone resorption: Tumor activation frequency should increase in the vincinity of DCC
+
+Differential Expression DCC and HSC?
