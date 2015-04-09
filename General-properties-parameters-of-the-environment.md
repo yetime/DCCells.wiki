@@ -34,4 +34,4 @@ Activation frequency
 * Frequently given: Bone surface / Bone volume (in mm^-1), 63 - 87 (according to Martin-Badosa 2003)
 
 # Cancer Cell properties
-0.01% of circulating tumour cells will form mestasis -> 10000 cells necessary to form one tumor!
+0.01% of circulating tumour cells will form mestasis -> 10000 cells necessary to form one tumor! (Banys 2012)
