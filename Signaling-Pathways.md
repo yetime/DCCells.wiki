@@ -4,6 +4,7 @@ RANKL/RANK/OPG
 TRAIL
 * Binds OPG as well
 * Trial is ligand for apoptotic receptors (TNF family)
+* Trial is abundandly expressed in the BM and can kill DCC, possibly that autophagy can protect them to an extend (Sosa 2013)
 
 TGFbeta
 * in early stages anti-proliferative, later-on pro-metastatic (how does that happen?)
