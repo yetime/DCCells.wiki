@@ -1,5 +1,5 @@
 How das Osteoporosis effect metastisis risk in breast cancer women?
-* Treatment against Osteoporosis decreases risk of relapse...
+* Treatment against Osteoporosis decreases risk of relapse? Seems so (Kremer 2014)
 
 Is the release of HSC related to bone-turnover and if so, what is the frequency?
 
@@ -11,3 +11,5 @@ Other possibilities for "vicious cycles":
 * Actived DCCs increase bone resorption: Tumor activation frequency should increase in the vincinity of DCC
 
 Differential Expression DCC and HSC?
+
+Find numbers for circulating tumor cells and how many of them seed the bone. Plug into model and check the timeframe of activation...
