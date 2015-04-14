@@ -12,4 +12,5 @@ Other possibilities for "vicious cycles":
 
 Differential Expression DCC and HSC?
 
-Find numbers for circulating tumor cells and how many of them seed the bone. Plug into model and check the timeframe of activation...
+Find numbers for circulating tumor cells and how many of them seed the bone. Plug into model and check the timeframe of activation.
+* Maybe possible to modify this basic model then to consider different "fitness" of different tumour cells to seed a new niche
