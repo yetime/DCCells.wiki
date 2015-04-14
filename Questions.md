@@ -1,5 +1,5 @@
 How das Osteoporosis effect metastisis risk in breast cancer women?
-* Treatment against Osteoporosis decreases risk of relapse? Seems so (Kremer 2014)
+* Treatment against Osteoporosis decreases risk of relapse (Kremer 2014)
 
 Is the release of HSC related to bone-turnover and if so, what is the frequency?
 
