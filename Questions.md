@@ -14,6 +14,7 @@ Differential Expression DCC and HSC?
 
 Find numbers for circulating tumor cells and how many of them seed the bone. Plug into model and check the timeframe of activation.
 * Maybe possible to modify this basic model then to consider different "fitness" of different tumour cells to seed a new niche
+* Numbers of CTC per ml of blood for different cancers in: Toss 2014 (CTC enumeration and characterization: moving toward personalized medicine)
 
 Circulating peripheral blood TC show circadian pattern similar to 34+ HSC (Paiva 2013). Does bone resorption have a pattern?
 * Bone resorption (Osteclast markers) follows the same circadian pattern (measured in breast cancer women in Generali 2007)
