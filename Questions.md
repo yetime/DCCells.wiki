@@ -16,3 +16,4 @@ Find numbers for circulating tumor cells and how many of them seed the bone. Plu
 * Maybe possible to modify this basic model then to consider different "fitness" of different tumour cells to seed a new niche
 
 Circulating peripheral blood TC show circadian pattern similar to 34+ HSC (Paiva 2013). Does bone resorption have a pattern?
+* Bone resorption (Osteclast markers) follows the same circadian pattern (measured in breast cancer women in Generali 2007)
