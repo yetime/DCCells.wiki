@@ -18,3 +18,5 @@ Find numbers for circulating tumor cells and how many of them seed the bone. Plu
 
 Circulating peripheral blood TC show circadian pattern similar to 34+ HSC (Paiva 2013). Does bone resorption have a pattern?
 * Bone resorption (Osteclast markers) follows the same circadian pattern (measured in breast cancer women in Generali 2007)
+
+Would it be possible to distinguish whether it is osteoclasts that set DCC free when they arrive or if it is the retraction of osteoblasts beforehand that frees the bone surface and also the DCC?
