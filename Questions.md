@@ -21,3 +21,8 @@ Circulating peripheral blood TC show circadian pattern similar to 34+ HSC (Paiva
 
 Would it be possible to distinguish whether it is osteoclasts that set DCC free when they arrive or if it is the retraction of osteoblasts beforehand that frees the bone surface and also the DCC (or signals the DCCs to move away)?
 * Do DCC change shape? Do DCCs look morphologically different from activated ones?
+
+Molecules to talk about:
+* TRAIL (binds OPG) -> Experiments show addition of OPG results in more but slightly smaller tumours
+* HIF-1alpha and stuff dealing with hypoxia
+* VCAM-1 and other things related to cell-adhesion, contact-inhibition and stuff OC or pre-OC do to move bone-lining cells away
