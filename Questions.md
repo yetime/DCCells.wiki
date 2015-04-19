@@ -24,5 +24,5 @@ Would it be possible to distinguish whether it is osteoclasts that set DCC free 
 
 Molecules to talk about:
 * TRAIL (binds OPG) -> Experiments show addition of OPG results in more but slightly smaller tumours and other apoptotic signals
-* HIF-1alpha and stuff dealing with hypoxia
+* HIF-1alpha (inducting angiogenesis - also in MM) and stuff dealing with hypoxia
 * VCAM-1 and other things related to cell-adhesion, contact-inhibition and stuff OC or pre-OC do to move bone-lining cells away
