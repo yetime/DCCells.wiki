@@ -7,3 +7,6 @@
 * BV/TV: 21.8% in women and 19.7% in men (https://www.aace.com/files/bone_atlas.ppt)
 * Eroded surface: 2.3% in women and 1.5% in men (https://www.aace.com/files/bone_atlas.ppt)
 * Acf: 0.42 y (https://www.aace.com/files/bone_atlas.ppt)
+
+* BMU length: 2-6mm
+* BMU speed: 35um / day (Bain 2005)
