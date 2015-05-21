@@ -10,4 +10,4 @@
 
 * BMU length: 2-6mm
 * BMU width: 200 um (Skeletal Tissue Mechanics By R. Bruce Martin, David B. Burr, Neil A. )
-* BMU speed: 35um / day (Bain 2005)
+* BMU speed: 35um/day (Bain 2005), 30um/day in trab. bone (Parfitt 1984)
