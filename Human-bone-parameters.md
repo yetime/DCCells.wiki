@@ -9,4 +9,5 @@
 * Acf: 0.42 y (https://www.aace.com/files/bone_atlas.ppt)
 
 * BMU length: 2-6mm
+* BMU width: 200 um
 * BMU speed: 35um / day (Bain 2005)
