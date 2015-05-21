@@ -9,5 +9,5 @@
 * Acf: 0.42 y (https://www.aace.com/files/bone_atlas.ppt)
 
 * BMU length: 2-6mm
-* BMU width: 200 um
+* BMU width: 200 um (Skeletal Tissue Mechanics By R. Bruce Martin, David B. Burr, Neil A. )
 * BMU speed: 35um / day (Bain 2005)
